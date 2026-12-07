@@ -134,7 +134,7 @@ I design and build full-stack web applications, containerized cloud workloads, a
 <h2 align="center">Contribution Streak</h2>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Eyaagul&theme=transparent&hide_border=true&ring=2563EB&fire=38BDF8&currStreakLabel=3B82F6&sideLabels=3B82F6&dates=808080" alt="GitHub Contribution Streak">
+  <img width="75%" src="https://streak-stats.demolab.com?user=Eyaagul&theme=transparent&hide_border=true&ring=16A34A&fire=22C55E&currStreakNum=16A34A&sideNums=16A34A&currStreakLabel=16A34A&sideLabels=16A34A&dates=808080" alt="GitHub Contribution Streak">
 </p>
 
 ---
