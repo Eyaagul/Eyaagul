@@ -1,88 +1,48 @@
-<!-- ========================================================= -->
-<!--              EYAAGUL N M | GITHUB PROFILE                 -->
-<!-- ========================================================= -->
-
 <div align="center">
 
-  <!-- RESPONSIVE BLUE BANNER -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:1D4ED8,100:38BDF8&text=Eyaagul%20N%20M&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Full%20Stack%20Developer%20%7C%20Cloud%20Engineer%20%7C%20Analyst&descAlignY=60&descSize=16&animation=fadeIn">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1E3A8A,50:2563EB,100:60A5FA&text=Eyaagul%20N%20M&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Full%20Stack%20Developer%20%7C%20Cloud%20Engineer%20%7C%20Analyst&descAlignY=60&descSize=16&animation=fadeIn">
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1E3A8A,50:2563EB,100:38BDF8&text=Eyaagul%20N%20M&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Full%20Stack%20Developer%20%7C%20Cloud%20Engineer%20%7C%20Analyst&descAlignY=60&descSize=16&animation=fadeIn" alt="Eyaagul N M Profile Banner">
-  </picture>
-
-  <h1>Hi, I'm Eyaagul N M 👋</h1>
-
-  <!-- ANIMATED TYPING -->
-  <a href="https://github.com/Eyaagul">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=AI+Full+Stack+Developer;Cloud+%26+DevOps+Engineer;Data+%26+Business+Analyst;Building+Scalable+Cloud-Native+Applications" alt="Typing SVG">
-  </a>
+  <h1>Eyaagul N M</h1>
 
   <p>
-    <strong>Engineering Scalable Systems &nbsp;•&nbsp; Cloud Infrastructure &nbsp;•&nbsp; Data-Driven Solutions</strong>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=AI+Full+Stack+Developer;Cloud+%26+DevOps+Engineer;Data+%26+Business+Analyst;Building+Scalable+Cloud-Native+Systems" alt="Role Typing Animation">
   </p>
 
-  <!-- GITHUB BADGES -->
   <p>
-    <a href="https://github.com/Eyaagul?tab=followers">
-      <img src="https://img.shields.io/github/followers/Eyaagul?label=Followers&style=for-the-badge&color=2563EB&labelColor=0F172A" alt="Followers">
-    </a>
-    <a href="https://github.com/Eyaagul?tab=repositories">
-      <img src="https://img.shields.io/github/stars/Eyaagul?label=Stars&style=for-the-badge&color=3B82F6&labelColor=0F172A" alt="Stars">
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=Eyaagul&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile Views">
+    <strong>Full Stack Engineering &nbsp;&bull;&nbsp; Cloud Infrastructure &nbsp;&bull;&nbsp; Data Analytics</strong>
   </p>
 
-  <!-- QUICK LINKS -->
   <p>
-    <a href="https://www.linkedin.com/in/eyaagul-n-muruganandam-9358a1223/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="mailto:eyaagulnm@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="Email">
-    </a>
-    <a href="https://github.com/Eyaagul">
-      <img src="https://img.shields.io/badge/GitHub-Follow-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-    </a>
+    <a href="https://www.linkedin.com/in/eyaagul-n-muruganandam-9358a1223/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eyaagulnm@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=Eyaagul&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile Views">
   </p>
 
 </div>
 
 ---
 
-<!-- ========================================================= -->
-<!--                       ABOUT ME                            -->
-<!-- ========================================================= -->
-
 <h2 align="center">About Me</h2>
 
 <table width="100%">
 <tr>
-<td width="65%" align="left" valign="middle">
+<td width="68%" align="left" valign="middle">
 
-### Building Practical Software at the Intersection of AI, Cloud & Data
+<h3>Engineering Practical Solutions Across AI, Cloud &amp; Data</h3>
 
-I am an aspiring **AI Full Stack Developer, Cloud Engineer, and Analyst** focused on designing reliable applications, automating infrastructure, and turning raw data into actionable insights.
+I design and build full-stack web applications, containerized cloud workloads, and end-to-end analytics workflows focused on reliability and real-world impact.
 
-- **Full Stack Development:** Building end-to-end web applications with **Python, Flask, React, and SQL**
-- **Cloud & Containers:** Deploying and managing workloads with **AWS** and **Docker**
-- **DevOps & Automation:** Implementing **CI/CD pipelines** with Jenkins, Git, and Linux
-- **Data & Analytics:** Delivering analytical workflows with **SQL, Python, and Power BI**
-- **AI Engineering:** Exploring practical **AI integrations** for real-world problem solving
+<ul>
+  <li><strong>Full Stack Development:</strong> Python, Flask REST APIs, React, and relational databases (MySQL &amp; PostgreSQL)</li>
+  <li><strong>Cloud &amp; DevOps:</strong> AWS services, Docker containerization, Jenkins CI/CD pipelines, and Linux</li>
+  <li><strong>Data &amp; Analytics:</strong> Data preprocessing, SQL exploration, and interactive Power BI reporting</li>
+  <li><strong>AI Integration:</strong> Exploring applied AI workflows to build intelligent developer and business tools</li>
+</ul>
 
-<br>
-
-> *"Don't just learn technology. Understand it, build with it, and make it useful."*
+<blockquote>
+  <em>"Don't just learn technology. Understand it, build with it, and make it useful."</em>
+</blockquote>
 
 </td>
+<td width="32%" align="center" valign="middle">
 
-<td width="35%" align="center" valign="middle">
-
-<img src="./assets/profile.jpg" width="90%" alt="Eyaagul N M - Profile Picture">
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Eyaagul&show_icons=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=0EA5E9&text_color=808080" width="100%" alt="GitHub Overview">
+<img src="./assets/profile.jpg" width="210" alt="Eyaagul N M">
 
 </td>
 </tr>
@@ -90,21 +50,13 @@ I am an aspiring **AI Full Stack Developer, Cloud Engineer, and Analyst** focuse
 
 ---
 
-<!-- ========================================================= -->
-<!--                       TECH STACK                          -->
-<!-- ========================================================= -->
-
-<h2 align="center">Tech Stack & Tools</h2>
-
-<p align="center">
-  Core languages, frameworks, cloud platforms, and developer tools I build with.
-</p>
+<h2 align="center">Tech Stack</h2>
 
 <table width="100%">
 <tr>
 <td width="50%" align="center" valign="top">
 
-<h4>Languages & Databases</h4>
+<h4>Languages &amp; Databases</h4>
 <p>
   <img src="https://skillicons.dev/icons?i=python,mysql,postgresql,html,css,javascript&theme=dark" alt="Languages and Databases">
 </p>
@@ -112,9 +64,9 @@ I am an aspiring **AI Full Stack Developer, Cloud Engineer, and Analyst** focuse
 </td>
 <td width="50%" align="center" valign="top">
 
-<h4>Frameworks & Runtime</h4>
+<h4>Cloud &amp; DevOps</h4>
 <p>
-  <img src="https://skillicons.dev/icons?i=flask,react,vite,nodejs&theme=dark" alt="Frameworks and Runtime">
+  <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,git,github,linux&theme=dark" alt="Cloud and DevOps">
 </p>
 
 </td>
@@ -122,15 +74,15 @@ I am an aspiring **AI Full Stack Developer, Cloud Engineer, and Analyst** focuse
 <tr>
 <td width="50%" align="center" valign="top">
 
-<h4>Cloud & DevOps</h4>
+<h4>Frameworks &amp; Runtime</h4>
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,git,github,linux&theme=dark" alt="Cloud and DevOps">
+  <img src="https://skillicons.dev/icons?i=flask,react,vite,nodejs&theme=dark" alt="Frameworks and Runtime">
 </p>
 
 </td>
 <td width="50%" align="center" valign="top">
 
-<h4>Tools & Platforms</h4>
+<h4>Tools &amp; Platforms</h4>
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,postman,powershell,npm&theme=dark" alt="Tools and Platforms">
 </p>
@@ -141,54 +93,16 @@ I am an aspiring **AI Full Stack Developer, Cloud Engineer, and Analyst** focuse
 
 ---
 
-<!-- ========================================================= -->
-<!--                    GITHUB STATISTICS                      -->
-<!-- ========================================================= -->
-
-<h2 align="center">GitHub Analytics</h2>
-
-<p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Eyaagul&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=0EA5E9&text_color=808080&ring_color=2563EB" alt="GitHub Statistics">
-  &nbsp;&nbsp;
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eyaagul&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=3B82F6&text_color=808080" alt="Top Languages">
-</p>
-
-<h3 align="center">Contribution Streak</h3>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Eyaagul&theme=transparent&hide_border=true&ring=2563EB&fire=38BDF8&currStreakLabel=3B82F6&sideLabels=3B82F6&dates=808080" alt="GitHub Contribution Streak">
-</p>
-
-<h3 align="center">Contribution Activity</h3>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Eyaagul&bg_color=00000000&color=3B82F6&line=2563EB&point=38BDF8&area=true&area_color=3B82F6&hide_border=true&custom_title=Contribution%20Activity%20Graph" alt="GitHub Activity Graph">
-</p>
-
----
-
-<!-- ========================================================= -->
-<!--                    FEATURED PROJECTS                      -->
-<!-- ========================================================= -->
-
 <h2 align="center">Featured Projects</h2>
-
-<p align="center">
-  Selected full-stack engineering and data analytics projects.
-</p>
 
 <table width="100%">
 <tr>
 <td width="50%" align="center" valign="top">
 
-<h3>Smart Inventory & Order System</h3>
-
-<a href="https://github.com/Eyaagul/smart-inventory-order-system">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Eyaagul&repo=smart-inventory-order-system&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=0EA5E9&text_color=808080" width="95%" alt="Smart Inventory & Order Management System">
-</a>
+<h3>Smart Inventory &amp; Order System</h3>
 
 <p>
-  Full-stack inventory and order management platform built with React, Flask REST API, and MySQL 8.
+  Full-stack inventory tracking and order management platform built with a Flask REST API, React frontend, and MySQL 8.
 </p>
 
 <p>
@@ -198,22 +112,17 @@ I am an aspiring **AI Full Stack Developer, Cloud Engineer, and Analyst** focuse
   <img src="https://img.shields.io/badge/MySQL-3B82F6?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
 </p>
 
-<a href="https://github.com/Eyaagul/smart-inventory-order-system">
-  <img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Smart Inventory Repository">
-</a>
+<p>
+  <a href="https://github.com/Eyaagul/smart-inventory-order-system"><img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Smart Inventory Repository"></a>
+</p>
 
 </td>
-
 <td width="50%" align="center" valign="top">
 
 <h3>Customer Data Analytics</h3>
 
-<a href="https://github.com/Eyaagul/customer-data-analytics-project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Eyaagul&repo=customer-data-analytics-project&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=0EA5E9&text_color=808080" width="95%" alt="Customer Data Analytics Project">
-</a>
-
 <p>
-  End-to-end analytics pipeline covering Python preprocessing, SQL exploration, and Power BI reporting.
+  End-to-end analytics pipeline covering Python data preprocessing, SQL cohort exploration, and Power BI dashboards.
 </p>
 
 <p>
@@ -223,134 +132,32 @@ I am an aspiring **AI Full Stack Developer, Cloud Engineer, and Analyst** focuse
   <img src="https://img.shields.io/badge/Jupyter-3B82F6?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
 </p>
 
-<a href="https://github.com/Eyaagul/customer-data-analytics-project">
-  <img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Customer Data Analytics Repository">
-</a>
+<p>
+  <a href="https://github.com/Eyaagul/customer-data-analytics-project"><img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Customer Data Analytics Repository"></a>
+</p>
 
 </td>
 </tr>
 </table>
 
-<br>
-
 <p align="center">
-  <a href="https://github.com/Eyaagul?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories">
-  </a>
+  <a href="https://github.com/Eyaagul?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories"></a>
 </p>
 
 ---
 
-<!-- ========================================================= -->
-<!--                   CONTRIBUTION SNAKE                      -->
-<!-- ========================================================= -->
-
-<h2 align="center">Contribution Graph</h2>
+<h2 align="center">Contribution Streak</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eyaagul/Eyaagul/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Eyaagul/Eyaagul/output/github-contribution-grid-snake-blue.svg">
-    <img src="https://raw.githubusercontent.com/Eyaagul/Eyaagul/output/github-contribution-grid-snake-blue.svg" alt="GitHub Contribution Snake">
-  </picture>
-</p>
-
-<!--
-===========================================================
-              GITHUB CONTRIBUTION SNAKE SETUP
-===========================================================
-
-1. Create this file in your profile repository:
-
-   .github/workflows/snake.yml
-
-2. Add the following GitHub Actions workflow:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Contribution Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: Eyaagul
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/github-contribution-grid-snake-blue.svg?color_snake=2563EB&color_dots=DBEAFE,93C5FD,60A5FA,3B82F6,1D4ED8
-
-      - name: Deploy Snake to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-3. Go to your repository's Actions tab.
-4. Run "Generate Contribution Snake" manually.
-5. Verify that the `output` branch is created.
-6. Refresh your GitHub profile.
-
-===========================================================
--->
-
----
-
-<!-- ========================================================= -->
-<!--                     CONNECT WITH ME                       -->
-<!-- ========================================================= -->
-
-<h2 align="center">Connect</h2>
-
-<p align="center">
-  Open to collaborating on software engineering, cloud infrastructure, and data analytics projects.
-</p>
-
-<p align="center">
-  <a href="https://github.com/Eyaagul">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/eyaagul-n-muruganandam-9358a1223/">
-    <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  &nbsp;
-  <a href="mailto:eyaagulnm@gmail.com">
-    <img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+  <img width="75%" src="https://streak-stats.demolab.com?user=Eyaagul&theme=transparent&hide_border=true&ring=2563EB&fire=38BDF8&currStreakLabel=3B82F6&sideLabels=3B82F6&dates=808080" alt="GitHub Contribution Streak">
 </p>
 
 ---
-
-<!-- ========================================================= -->
-<!--                         FOOTER                            -->
-<!-- ========================================================= -->
 
 <div align="center">
 
-  <p><strong>Learn &nbsp;•&nbsp; Build &nbsp;•&nbsp; Scale</strong></p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=110&section=footer&animation=fadeIn" alt="Footer Wave">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=120&section=footer&animation=fadeIn" alt="Blue Waving Footer">
-
-  <sub>© 2026 Eyaagul N M</sub>
+  <sub>&copy; 2026 Eyaagul N M</sub>
 
 </div>
-
-<!-- ========================================================= -->
-<!--                    END OF README                          -->
-<!-- ========================================================= -->
