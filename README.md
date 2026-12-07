@@ -11,7 +11,7 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/eyaagul-n-muruganandam-9358a1223/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eyaagulnm@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=Eyaagul&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile Views">
+    <a href="https://www.linkedin.com/in/eyaagul-n-muruganandam-9358a1223/"><img src="https://img.shields.io/badge/LinkedIn-Connect-16A34A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Connect"></a>&nbsp;&nbsp;<a href="mailto:eyaagulnm@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-16A34A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact"></a>&nbsp;&nbsp;<a href="https://eyaagul.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=Eyaagul&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile Views">
   </p>
 
 </div>
@@ -50,46 +50,31 @@ I design and build full-stack web applications, containerized cloud workloads, a
 
 ---
 
-<h2 align="center">Tech Stack</h2>
+<div align="center">
 
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
+  <h2>Tech Stack</h2>
 
-<h4>Languages &amp; Databases</h4>
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgresql,html,css,javascript&theme=dark" alt="Languages and Databases">
-</p>
+  <h4>Languages &amp; Databases</h4>
+  <p>
+    <img src="https://skillicons.dev/icons?i=python,mysql,postgresql,html,css,javascript&theme=dark" alt="Languages and Databases">
+  </p>
 
-</td>
-<td width="50%" align="center" valign="top">
+  <h4>Frameworks &amp; Runtime</h4>
+  <p>
+    <img src="https://skillicons.dev/icons?i=flask,react,vite,nodejs&theme=dark" alt="Frameworks and Runtime">
+  </p>
 
-<h4>Cloud &amp; DevOps</h4>
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,git,github,linux&theme=dark" alt="Cloud and DevOps">
-</p>
+  <h4>Cloud &amp; DevOps</h4>
+  <p>
+    <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,git,github,linux&theme=dark" alt="Cloud and DevOps">
+  </p>
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
+  <h4>Tools &amp; Platforms</h4>
+  <p>
+    <img src="https://skillicons.dev/icons?i=vscode,postman,powershell,npm&theme=dark" alt="Tools and Platforms">
+  </p>
 
-<h4>Frameworks &amp; Runtime</h4>
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,react,vite,nodejs&theme=dark" alt="Frameworks and Runtime">
-</p>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<h4>Tools &amp; Platforms</h4>
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,postman,powershell,npm&theme=dark" alt="Tools and Platforms">
-</p>
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
